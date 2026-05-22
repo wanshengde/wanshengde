@@ -16,7 +16,7 @@
 - 🌱 I’m currently learning **Large Language Models, Vision-Language Models and Cloud Native**
 - 💬 Ask me about **Python, Java, AI, Backend, Linux**
 - ⚡ Fun fact: I love turning ideas into real projects
-- 📫 Reach me at: **your_email@example.com**
+- 📫 Reach me at: **hkws2002@vip.qq.com**
 
 ---
 
